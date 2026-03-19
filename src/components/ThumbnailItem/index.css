@@ -1,0 +1,23 @@
+/* Write your code here. */
+.list-item {
+  margin-right: 12px;
+  margin-bottom: 12px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  opacity: 0.5;
+}
+
+.active {
+  opacity: 1;
+}
