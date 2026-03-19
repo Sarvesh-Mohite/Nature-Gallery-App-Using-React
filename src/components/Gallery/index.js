@@ -96,7 +96,7 @@ class Gallery extends Component {
         <div className="gallery-container">
           <img src={imageUrl} alt={imageAltText} className="selected-image" />
           <h1 className="heading">Nature Photography</h1>
-          <p className="description">Nature photography by Rahul</p>
+          <p className="description">Nature photography by Sarvesh</p>
           <ul className="thumbnail-list-container">
             {imagesList.map(eachImage => (
               <ThumbnailItem
